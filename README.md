@@ -73,6 +73,3 @@ The dataset contains customer transaction and behavioral data including:
 
 ---
 
-## 🔗 Project Notebook
-
-[Add your notebook link here]
